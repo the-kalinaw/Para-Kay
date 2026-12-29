@@ -19,7 +19,7 @@ It begins with a sunflower. These are the last lines of "buhay ng mirasol":
 
 ## Built with
 
-React, TypeScript, React Three Fiber for the 3D book, and Supabase for the poems. This repo only holds the page that takes you to the book, not its source code.
+React, TypeScript, React Three Fiber for the 3D book, and Cloudflare for the poems, songs, and pictures. This repo only holds the page that takes you to the book, not its source code.
 
 The poems are mine. Please ask me before you repost them.
 
